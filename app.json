@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "ReactHub",
+    "slug": "mtaahub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/ic_launcher.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "mtaahub",
+    "splash": {
+      "backgroundColor": "#0D0B08"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.test.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/ic_launcher.png",
+        "backgroundColor": "#0D0B08"
+      },
+      "package": "com.mtaahub.app"
+    },
+    "web": {
+      "favicon": "./assets/Cher client, Veuillez reessayer plus tard ici."
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ecba300d-1f19-4220-9b75-0a8254060814"
+      }
+    },
+    "owner": "aliraa",
+    "plugins": [
+      "expo-web-browser",
+      "expo-localization"
+    ]
+  }
+}
